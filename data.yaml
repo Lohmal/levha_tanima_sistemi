@@ -1,4 +1,4 @@
-path: C:/Users/volki/OneDrive/Desktop/levha_tanima/yolo_dataset
+path: levha_tanima/yolo_dataset
 train: train/images
 val: val/images
 test: test/images
