@@ -1,0 +1,15 @@
+20
+30
+50
+dur
+durak
+duz
+girisyok
+ilerisag
+ilerisol
+sag
+sagadonulmez
+sol
+soladonulmez
+tehlikeli_saga_donus
+tehlikeli_sola_donus

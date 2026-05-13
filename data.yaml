@@ -1,0 +1,7 @@
+path: C:/Users/volki/OneDrive/Desktop/levha_tanima/yolo_dataset
+train: train/images
+val: val/images
+test: test/images
+
+nc: 15
+names: ['20', '30', '50', 'dur', 'durak', 'duz', 'girisyok', 'ilerisag', 'ilerisol', 'sag', 'sagadonulmez', 'sol', 'soladonulmez', 'tehlikeli_saga_donus', 'tehlikeli_sola_donus']

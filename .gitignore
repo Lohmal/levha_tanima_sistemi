@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model dosyaları (büyük binary dosyalar)
+models/*.pt
+models/*.onnx
+models/*.hef
+
+# Veri seti
+dataset/
+yolo_dataset/
+
+# Node.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env*.local
+
+# Ortam değişkenleri
+.env
+.env.local
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Geçici dosyalar
+*.tmp
+*.log
